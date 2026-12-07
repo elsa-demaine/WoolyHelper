@@ -13,7 +13,7 @@ function init(client) {
 
             if (command === `!party`) {
                 return channel.send(
-                    `Please head to https://discord.com/channels/974030257432719381/1540450469338685571 for on the spot groups **or** check out the threads in https://discord.com/channels/974030257432719381/1551844878005051403!`
+                    `Please head to <#1540450469338685571> for on the spot groups **or** check out the threads in <#1551844878005051403>!`
                 );
             }
             else if (command ===`!fart`) {

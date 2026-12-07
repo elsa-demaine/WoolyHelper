@@ -96,7 +96,7 @@ function init(client) {
                     const embedMessage = new EmbedBuilder()
                         .setColor(0xb76bd7)
                         .setTitle('Looking for group')
-                        .setDescription(`Hey! Use this channel for when you're adventuring and want to party up right now! You can use @Shroom Search to notify other Shrooms <:wooly_search:1542552078327615530>\n--\nIf you are planning to host an event or party at a scheduled time, please use https://discord.com/channels/974030257432719381/1551844878005051403 <:wooly_party:1542547938323075104>`);
+                        .setDescription(`Hey! Use this channel for when you're adventuring and want to party up right now! You can use @Shroom Search to notify other Shrooms <:wooly_search:1542552078327615530>\n--\nIf you are planning to host an event or party at a scheduled time, please use <#1551844878005051403> <:wooly_party:1542547938323075104>`);
 
                     const newMessage = await message.channel.send({
                         embeds: [embedMessage],
